@@ -19,6 +19,12 @@ I am Byeong Cheol Lee, a master course student in Artificial Intelligence at Sun
 
 ## News
 <div>
+🎉(Dec 02, 2026) "PathCLIP: Decomposing and Aggregating Computational Paths for Training-Free Open-Vocabulary Semantic Segmentation" is accepted to AAAI 2027! Thanks to Sangeek Hyun, Kangmin Seo, Jae-Pil Heo.
+</div>
+<div>
+🎉(Dec 03, 2026) "Geometry to Action: A Multi-View Geometry Backbone for Robust Manipulation Policies" is accepted to AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models! Thanks to Eunbin Lee, Se Yeon Kim, Daeun Lee, Tae-Ho Kim, Seul-Ki Yeom.
+</div>
+<div>
 🎉(Oct 05, 2026) Joined Nota AI GmbH as a Research Intern.
 </div>
 <div>
@@ -34,6 +40,28 @@ I am Byeong Cheol Lee, a master course student in Artificial Intelligence at Sun
 ---
 
 ## Publications
+
+<div class="pub-card">
+  <div class="pub-card__thumb">
+    <img src="/images/pathclip-teaser.png" alt="PathCLIP" />
+  </div>
+  <div class="pub-card__body">
+    <strong class="pub-card__title"><a href="/publication/2027-pathclip">PathCLIP: Decomposing and Aggregating Computational Paths for Training-Free Open-Vocabulary Semantic Segmentation</a></strong><br/>
+    <em>AAAI Conference on Artificial Intelligence (AAAI), 2027</em><br/>
+    <strong>ByeongCheol Lee</strong>, Sangeek Hyun, Kangmin Seo, Jae-Pil Heo
+  </div>
+</div>
+
+<div class="pub-card">
+  <div class="pub-card__thumb">
+    <img src="/images/geo2action-teaser.png" alt="Geometry to Action" />
+  </div>
+  <div class="pub-card__body">
+    <strong class="pub-card__title"><a href="/publication/2027-geometry-to-action">Geometry to Action: A Multi-View Geometry Backbone for Robust Manipulation Policies</a></strong><br/>
+    <em>AAAI Conference on Artificial Intelligence (AAAI) Workshop on Geometric and Spatial Reasoning in Vision-Language Models, 2027</em><br/>
+    Eunbin Lee, Se Yeon Kim, Daeun Lee, <strong>ByeongCheol Lee</strong>, Tae-Ho Kim, Seul-Ki Yeom
+  </div>
+</div>
 
 <div class="pub-card">
   <div class="pub-card__thumb">
