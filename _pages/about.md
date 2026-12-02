@@ -22,7 +22,7 @@ I am Byeong Cheol Lee, a master course student in Artificial Intelligence at Sun
 🎉(Dec 02, 2026) "PathCLIP: Decomposing and Aggregating Computational Paths for Training-Free Open-Vocabulary Semantic Segmentation" is accepted to AAAI 2027! Thanks to Sangeek Hyun, Kangmin Seo, Jae-Pil Heo.
 </div>
 <div>
-🎉(Dec 03, 2026) "Geometry to Action: A Multi-View Geometry Backbone for Robust Manipulation Policies" is accepted to AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models! Thanks to Eunbin Lee, Se Yeon Kim, Daeun Lee, Tae-Ho Kim, Seul-Ki Yeom.
+🎉(Dec 03, 2026) "Geometry to Action: A Multi-View Geometry Backbone for Robust Manipulation Policies" is accepted to AAAI 2027 Workshop on Geometric and Spatial Reasoning in Vision-Language Models. Congratulations, Eunbin Lee!
 </div>
 <div>
 🎉(Oct 05, 2026) Joined Nota AI GmbH as a Research Intern.
